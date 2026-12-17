@@ -128,8 +128,6 @@ Refer to the **project report PDF** for detailed explanation of:
 
 ---
 
-## Authors
+## Author
 
-- Divyansh Bansal  
-- Yug Sharma  
-- Rachit Jani  
+- Harshith Pavan Kumar B 25125018
